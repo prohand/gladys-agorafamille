@@ -10,6 +10,10 @@ Release.
 
 ## [Unreleased]
 
+## [2.0.7] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [2.0.6] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -106,7 +110,8 @@ Release.
 - CI (Prettier, ESLint, tests on Node 22 and 24, store checks, Docker build), UI-driven
   Release, multi-arch build, GitHub Releases and Dependabot.
 
-[Unreleased]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.6...HEAD
+[Unreleased]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.7...HEAD
+[2.0.7]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.4...v2.0.5
 [2.0.4]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.3...v2.0.4
