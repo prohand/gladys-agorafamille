@@ -7,6 +7,8 @@
 // time zone, computed here and nowhere else.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from '../dateFormatter.js';
+
 /** Agora Famille serves French municipalities. */
 export const PORTAL_TIME_ZONE = 'Europe/Paris';
 
@@ -119,7 +121,7 @@ function valid(year, month, day) {
  */
 export function formatDay(day, language) {
   const locale = { en: 'en-GB', fr: 'fr-FR', de: 'de-DE', es: 'es-ES' }[language] ?? 'en-GB';
-  return new Intl.DateTimeFormat(locale, {
+  return dateFormatter(locale, {
     timeZone: 'UTC',
     weekday: 'short',
     day: 'numeric',
