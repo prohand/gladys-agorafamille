@@ -10,6 +10,8 @@ Release.
 
 ## [Unreleased]
 
+## [2.0.8] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -114,7 +116,8 @@ Release.
 - CI (Prettier, ESLint, tests on Node 22 and 24, store checks, Docker build), UI-driven
   Release, multi-arch build, GitHub Releases and Dependabot.
 
-[Unreleased]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.7...HEAD
+[Unreleased]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.8...HEAD
+[2.0.8]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.6...v2.0.7
 [2.0.6]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.5...v2.0.6
 [2.0.5]: https://github.com/prohand/gladys-agorafamille/compare/v2.0.4...v2.0.5
