@@ -34,6 +34,7 @@ import {
   formatAmount,
   formatEuros,
 } from '../messages.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const logger = createLogger({ name: 'widget' });
 
@@ -339,7 +340,7 @@ function caption(snapshot, error, language) {
       es: 'Esperando la primera lectura del portal…',
     });
   }
-  const time = new Intl.DateTimeFormat('fr-FR', {
+  const time = dateFormatter('fr-FR', {
     timeZone: 'Europe/Paris',
     hour: '2-digit',
     minute: '2-digit',
